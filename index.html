@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07060b" />
+  <meta name="description" content="Alan Antoney — developer building thoughtful digital experiences." />
+  <title>Alan Antoney — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="Loading">
+    <div class="loader-mark">A<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>INITIALIZING EXPERIENCE</p>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Alan home">A<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Stack</a>
+      <a href="#work">Selected work</a>
+      <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="profile-container">
+    <img src="alanantoney.jpg" alt="Alan Antoney" class="profile-photo">
+</div>
+
+<a href="assets/Alan-Antoney-CV.pdf"
+   class="cv-button"
+   download>
+   <i class="fas fa-download"></i>
+   Download My CV
+</a>
+
+<a href="assets/Alan-Antoney-CV.pdf"
+   class="cv-preview"
+   target="_blank">
+   View My CV
+</a>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+        <h1 class="hero-title reveal">
+          Building digital<br>
+          <span class="gradient-text">experiences</span><br>
+          with intention<span class="purple">.</span>
+        </h1>
+        <p class="hero-intro reveal">I'm <strong>Alan Antoney</strong> — a developer who turns ideas into engaging, thoughtful experiences on the web.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary magnetic" href="#work">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta reveal">
+          <span>BASED IN INDIA</span><span class="meta-divider"></span><span>HTML · CSS · JS · PYTHON</span>
+        </div>
+      </div>
+
+      <div class="orb-stage reveal" aria-label="Abstract animated purple 3D orb">
+        <div class="orb-glow"></div>
+        <div class="orb" id="orb">
+          <div class="orb-core"></div>
+          <div class="orb-ring ring-one"></div>
+          <div class="orb-ring ring-two"></div>
+          <div class="orb-ring ring-three"></div>
+          <div class="orb-shine"></div>
+        </div>
+        <div class="orb-label label-top"><span>FIG. 001</span><i></i> DIGITAL MATTER</div>
+        <div class="orb-label label-bottom">CREATIVITY IN MOTION <span>✳</span></div>
+        <div class="orbit-caption">DESIGN <b>×</b> CODE <b>×</b> CURIOSITY</div>
+      </div>
+      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-kicker reveal"><span>01</span> / A LITTLE ABOUT ME</div>
+      <div class="about-grid">
+        <h2 class="section-title reveal">Curious mind.<br><span class="muted-title">Creative by nature.</span></h2>
+        <div class="about-content reveal">
+          <p class="large-copy">I enjoy the space where <span class="gradient-text">design meets technology</span> — shaping clean interfaces, experimenting with motion, and solving problems through code.</p>
+          <p class="body-copy">I'm continuously learning and building. My focus is on creating responsive websites that feel intuitive, look distinctive, and work beautifully across devices.</p>
+          <a class="under-link" href="#contact">More about what I do <span>↗</span></a>
+        </div>
+      </div>
+      <div class="stats-row reveal">
+        <div><strong>04<span>+</span></strong><small>CORE TECHNOLOGIES</small></div>
+        <div><strong>∞</strong><small>IDEAS TO EXPLORE</small></div>
+        <div><strong>100<span>%</span></strong><small>LEARNING MINDSET</small></div>
+      </div>
+    </section>
+
+    <section class="stack section-wrap section-pad" id="skills">
+      <div class="section-kicker reveal"><span>02</span> / THE TOOLKIT</div>
+      <div class="section-heading-row">
+        <h2 class="section-title reveal">Tools of<br><span class="muted-title">the trade.</span></h2>
+        <p class="body-copy reveal">A growing toolkit for bringing ideas to life — from structure and style to interaction and logic.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-symbol">5</div><h3>HTML5</h3><p>Semantic structure & accessible foundations.</p><span class="skill-type">STRUCTURE</span></article>
+        <article class="skill-card reveal"><span class="skill-number">02</span><div class="skill-symbol">✳</div><h3>CSS3</h3><p>Responsive layouts, visual systems & motion.</p><span class="skill-type">VISUALS</span></article>
+        <article class="skill-card reveal"><span class="skill-number">03</span><div class="skill-symbol">JS</div><h3>JavaScript</h3><p>Interactive experiences and dynamic interfaces.</p><span class="skill-type">INTERACTION</span></article>
+        <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-symbol">Py</div><h3>Python</h3><p>Problem solving, scripting & experimentation.</p><span class="skill-type">LOGIC</span></article>
+      </div>
+    </section>
+
+    <section class="work section-wrap section-pad" id="work">
+      <div class="section-kicker reveal"><span>03</span> / SELECTED WORK</div>
+      <div class="section-heading-row">
+        <h2 class="section-title reveal">Things I've<br><span class="muted-title">been building.</span></h2>
+        <p class="body-copy reveal"> A futuristic and responsive personal portfolio
+            built using HTML, CSS, and JavaScript. Features
+            interactive animations, modern UI design,
+            and smooth user experiences..</p>
+      </div>
+      <div class="project-grid">
+        <a class="project-card project-featured reveal" href="https://github.com/allnantoneyy" target="_blank" rel="noreferrer">
+          <div class="project-art art-one"><div class="art-orbit"></div><span class="art-code">&lt;A /&gt;</span><span class="art-caption">PERSONAL / 001</span></div>
+          <div class="project-info"><div><span class="project-type">WEB DESIGN · FRONTEND</span><h3>Personal Portfolio</h3></div><span class="project-arrow">↗</span></div>
+          <p>A digital home for my work, skills and experiments.</p>
+        </a>
+        <a class="project-card reveal" href="https://github.com/allnantoneyy" target="_blank" rel="noreferrer">
+          <div class="project-art art-two"><div class="mini-window"><span></span><span></span><span></span><div class="window-lines"></div></div><span class="art-caption">INTERFACE / 002</span></div>
+          <div class="project-info"><div><span class="project-type">JAVASCRIPT · UI ·  PYTHON · HTML ·  CSS ·  API </span><h3>FRIDAY AI</h3></div><span class="project-arrow">↗</span></div>
+          <p>A place for an interactive project description.</p>
+        </a>
+        <a class="project-card reveal" href="https://github.com/allnantoneyy" target="_blank" rel="noreferrer">
+          <div class="project-art art-three"><div class="python-mark">Py</div><span class="art-caption">AUTOMATION / 003</span></div>
+          <div class="project-info"><div><span class="project-type">PYTHON · LOGIC</span><h3>Python Experiment</h3></div><span class="project-arrow">↗</span></div>
+          <p>A place to feature a useful script or Python build.</p>
+        </a>
+      </div>
+      <a class="all-work-link reveal" href="https://github.com/allnantoneyy" target="_blank" rel="noreferrer">MORE ON GITHUB <span>↗</span></a>
+    </section>
+
+    <section class="contact section-wrap section-pad" id="contact">
+      <div class="contact-panel reveal">
+        <div class="contact-orb"></div>
+        <div class="section-kicker"><span>04</span> / NEXT STEPS</div>
+        <p class="contact-overline">HAVE AN IDEA?</p>
+        <h2>Let's make<br><span class="gradient-text">it happen.</span></h2>
+        <p class="contact-copy">Have a project, collaboration, or just want to say hello? My inbox is open.</p>
+        <a class="button button-primary magnetic" href="mailto:alan.antoneyy@gmail.com">Start a conversation <span>↗</span></a>
+        <div class="contact-bottom"><span>ALAN ANTONEY © 2026</span><span>BUILT WITH CURIOSITY <b>✳</b></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home">A<span>.</span></a>
+    <p>Designed & developed by Alan Antoney.</p>
+    <div class="footer-links"><a href="https://github.com/allnantoneyy" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
