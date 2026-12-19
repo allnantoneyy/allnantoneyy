@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Allantoney!
+# 👋 Hey, I'm ALAN ANTONEY!
 
 ### 💻 Intermediate Developer | Tech Enthusiast | Lifelong Learner
 
